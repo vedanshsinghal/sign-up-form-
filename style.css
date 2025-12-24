@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+    --formFont:"Roboto";
+}
+body{
+    margin: 0;
+}
+.container{
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar{
+    background-image: url("img.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+.vs{
+    width: 100%;
+    color: white;
+    font-size: 7rem;
+    font-family: var(--formFont);
+    padding:20px;
+    text-align: center;
+    background-color: rgb(0,0,0,0.5);
+    margin-bottom: 100px;
+}
+
+.formSide{
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    font-size: 3rem;
+    font-family: var(--formFont);
+    gap: 30px;
+}
+
+.fContainer{
+    display: flex;
+    font-size: 1rem;
+    gap: 100px;
+}
+
+.left, .right{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+input{
+    margin-bottom: 30px;
+}
+
+input:focus:invalid{
+    outline: none;
+    border: 2px solid red;
+}
+input:focus:valid{
+    outline: none;
+    border: 2px solid green;
+}
+
+input:focus{
+    transform: scale(1.02)
+}
+button{
+    width: 20%;
+    height: 15%;
+    border-radius: 10px;
+    background-color: rgb(108, 199, 108);
+    color: white;
+    font-family: var(--formFont);
+    font-weight: bold;
+}
